@@ -67,7 +67,6 @@ class Generator(nn.Module):
             # state size. 8 x 23 x 23
             nn.ConvTranspose2d(8, 3, kernel_size=6, stride=1, padding=0, bias=False),
             nn.Tanh(),
-            Scale(2.7),
             # state size. image_nc x 28 x 28
         ]
 
